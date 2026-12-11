@@ -1,0 +1,69 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0B1222" />
+      <stop offset="100%" stop-color="#0D1B3E" />
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 140) rotate(135) scale(420 280)">
+      <stop offset="0%" stop-color="#0E52DD" stop-opacity="0.42" />
+      <stop offset="60%" stop-color="#0E52DD" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0E52DD" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.55" />
+    </pattern>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E52DD" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+  <rect width="1200" height="320" rx="16" fill="url(#blueGlow)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Top Left Experience Pill -->
+  <rect x="64" y="48" width="276" height="30" rx="15" fill="#0E52DD" fill-opacity="0.16" stroke="#0E52DD" stroke-opacity="0.55" />
+  <circle cx="82" cy="63" r="4" fill="#38BDF8" />
+  <text x="96" y="68" fill="#93C5FD" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">8+ YEARS EXPERIENCE · KARACHI, PK</text>
+
+  <!-- Main Name & Title -->
+  <text x="64" y="132" fill="#F8FAFC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Naeem Ahmed Siddiqi</text>
+  <text x="64" y="172" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">
+    Senior Product Designer (UI/UX) <tspan fill="#38BDF8">&amp;</tspan> Full-Stack Engineer
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="64" y="194" width="96" height="3.5" rx="1.75" fill="url(#accentLine)" />
+
+  <!-- Value Proposition -->
+  <text x="64" y="232" fill="#94A3B8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="400">
+    Design Systems · MERN &amp; Next.js 16 · WebAssembly · Edge Architecture
+  </text>
+  <text x="64" y="258" fill="#64748B" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="500">
+    Creator of EasyConverty — 62+ Privacy-First Browser Utilities
+  </text>
+
+  <!-- Right Side: Designer + Engineer Visual Card -->
+  <g transform="translate(830, 52)">
+    <rect width="306" height="216" rx="12" fill="#0F172A" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.2" />
+    <!-- Window Dots -->
+    <circle cx="20" cy="20" r="4.5" fill="#EF4444" fill-opacity="0.85" />
+    <circle cx="36" cy="20" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
+    <circle cx="52" cy="20" r="4.5" fill="#10B981" fill-opacity="0.85" />
+    <text x="235" y="24" fill="#475569" font-family="Consolas, monospace" font-size="11">system.ts</text>
+    <line x1="0" y1="38" x2="306" y2="38" stroke="#1E293B" stroke-width="1" />
+
+    <!-- Code / Design Tokens Snippet -->
+    <text x="20" y="64" fill="#38BDF8" font-family="Consolas, monospace" font-size="12.5">const <tspan fill="#F8FAFC">craft</tspan> = {</text>
+    <text x="34" y="88" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">experience: <tspan fill="#34D399">"8+ Years"</tspan>,</text>
+    <text x="34" y="110" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">design: <tspan fill="#FBBF24">"Figma + UX Systems"</tspan>,</text>
+    <text x="34" y="132" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">stack: <tspan fill="#A78BFA">"MERN + Next.js"</tspan>,</text>
+    <text x="34" y="154" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">edge: <tspan fill="#38BDF8">"WASM + Cloudflare"</tspan>,</text>
+    <text x="34" y="176" fill="#94A3B8" font-family="Consolas, monospace" font-size="12">shipped: <tspan fill="#34D399">"62+ Live Tools"</tspan></text>
+    <text x="20" y="198" fill="#38BDF8" font-family="Consolas, monospace" font-size="12.5">};</text>
+  </g>
+</svg>
