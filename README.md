@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Self-Hosted Hero Banner (Zero Broken External Banner APIs) -->
+<!-- Self-Hosted 2x Retina Banner (Real Plus Jakarta Sans Font) -->
 <a href="https://easyconverty.com/">
-  <img src="./assets/hero-banner.svg" alt="Naeem Ahmed Siddiqi — Senior Product Designer & Full-Stack Engineer" width="100%" />
+  <img src="./assets/hero-banner.png" alt="Naeem Ahmed Siddiqi — Senior Product Designer & AI-First Design Engineer" width="100%" />
 </a>
 
 <br />
