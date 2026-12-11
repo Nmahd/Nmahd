@@ -27,9 +27,9 @@
 
 ---
 
-### 💡 Design Philosophy & Engineering Approach
+### 💡 Design Philosophy & AI-First Engineering
 
-With **8+ years of hands-on experience** across **Product Design (UI/UX)** and **Full-Stack Engineering**, I bridge the gap between high-craft visual interfaces and resilient production systems. I don't just hand off Figma frames—I architect the design tokens, frontend state, APIs, and edge infrastructure that bring products to market.
+With **8+ years of hands-on experience** in **Product Design (UI/UX)** and **AI-accelerated full-stack shipping**, I turn product ideas from Figma systems into live, revenue-ready web apps—without the traditional handoff bottleneck.
 
 <table>
   <tr>
@@ -43,12 +43,12 @@ With **8+ years of hands-on experience** across **Product Design (UI/UX)** and *
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ Full-Stack MERN &amp; Edge Engineering</h4>
+      <h4>⚡ AI-Native Build &amp; Edge Stack</h4>
       <ul>
-        <li><strong>MERN Core:</strong> MongoDB, Express.js, React, and Node.js with clean modular service layers.</li>
-        <li><strong>Modern React &amp; Next.js:</strong> Next.js 16 (App Router, SSR/ISR), React 19, TypeScript, Tailwind CSS v4.</li>
-        <li><strong>Data &amp; Security:</strong> PostgreSQL, Supabase (RLS), JWT/RBAC auth, and zero-trust API validation.</li>
-        <li><strong>Edge &amp; Client-Side Perf:</strong> Cloudflare Workers, R2, WebAssembly (WASM), and Core Web Vitals optimization.</li>
+        <li><strong>Rapid Shipping:</strong> AI-assisted engineering workflows from interactive prototype to production.</li>
+        <li><strong>Modern Web:</strong> Next.js 16 (App Router / SSR), React 19, TypeScript, Tailwind CSS v4.</li>
+        <li><strong>Full-Stack &amp; Data:</strong> MERN (MongoDB, Express, Node.js), PostgreSQL, Supabase (RLS).</li>
+        <li><strong>Edge &amp; Client-Side Perf:</strong> Cloudflare Workers, R2, WebAssembly (WASM), and Technical SEO.</li>
       </ul>
     </td>
   </tr>
